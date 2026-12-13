@@ -8,6 +8,8 @@ Executed by the Claude scheduled task every Sunday 18:00 IST. Source of the full
 - Image URL: `https://raw.githubusercontent.com/grepx-support/grepx-academy-assets/main/img/<year>/<CODE>.jpg`
 - WhatsApp: +91 820 888 4744, link `https://wa.me/918208884744?text=Hi%2C%20I%20saw%20post%20<CODE>`
 
+- Daily check Zap workflow: `01a26e96-b37c-7962-afcd-2a8bb4a91181` (09:00 IST, emails growwithgrepx@gmail.com only on issues). Its site fact list lives in `lib/config.ts` of that workflow: update it when the site changes on purpose.
+
 ## Scope rules
 - Write only to this repo. Never commit student data, names, photos or marks.
 - Never publish. Only create Facebook drafts. The founder schedules or deletes them in Meta Business Suite.
