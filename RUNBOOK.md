@@ -16,7 +16,7 @@ Executed by the Claude scheduled task every Sunday 18:00 IST. Source of the full
 1. Fetch https://academy.grepx.co.in/ . Record fees, trial, course count, formats. If fetch fails twice: no price or offer content this week; swap Friday offer posts to a non-offer pillar.
 2. Reconcile last week: for each `gx_posts` record with status `fb_draft*`, check the Page's posts. Published: set `published`. Missing after its date: set `declined`.
 3. Read `specs/` for the last 60 days. Collect used `topic_key` values. Never repeat one within 45 days.
-4. Plan next Monday to Friday: one post per school per day using the pillar grid below. Codes `GXT-MMDD`, `GXA-MMDD`.
+4. Target week = the Monday to Friday after the run date. If `specs/` already holds codes for that week, skip steps 4 to 9 (no duplicates) and go to step 10. Otherwise plan it: one post per school per day using the pillar grid below. Codes `GXT-MMDD`, `GXA-MMDD`.
 5. Write `specs/<CODE>.json` per post (see Content rules). Pick the template that makes the idea visual: `steps`, `quiz`, `split`, `offer`. Do not use the same template on consecutive days for one school.
 6. Run checks (below). Fix up to 2 times. Still failing: drop that post and note it in the run summary.
 7. `python -m render.cli specs/<new codes>.json`. Look at every image (view the JPG). Fix overflow or clipping.
