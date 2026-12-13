@@ -1,0 +1,19 @@
+{
+  "code": "GXT-1217",
+  "date": "2026-12-17",
+  "school": "T",
+  "pillar": "Inside the academy",
+  "topic_key": "toolkit-docker-quiz",
+  "template": "quiz",
+  "headline_1": "Quick quiz.",
+  "headline_2": "Toolkit edition.",
+  "subline": "",
+  "question": "Same app, every laptop. Which tool makes it run identically?",
+  "options": [
+    "Git",
+    "Docker",
+    "Excel"
+  ],
+  "answer": 1,
+  "caption": "Answer: B, Docker. It packs your app with everything it needs, so it runs the same on any machine.\n\nDocker sits in the GrepX Academy Toolkit with Git, CI/CD and AI tools.\n\nउत्तर: B, Docker.\n\nWhatsApp us: https://wa.me/918208884744?text=Hi%2C%20I%20saw%20post%20GXT-1217\n#GrepXAcademy #Docker"
+}

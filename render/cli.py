@@ -1,6 +1,6 @@
 """Render a post spec to JPG (still) and optionally MP4 (animated).
 
-Usage: python -m render.cli specs/GXT-1214.json [--video]
+Usage: python -m render.cli specs/*.json [--video]
 Outputs img/<year>/<code>.jpg and video/<year>/<code>.mp4.
 """
 import argparse
@@ -12,9 +12,9 @@ import cairocffi as cairo
 from PIL import Image
 
 from . import brand as b
-from .templates import steps
+from .templates import steps, quiz, split, offer
 
-TEMPLATES = {"steps": steps}
+TEMPLATES = {"steps": steps, "quiz": quiz, "split": split, "offer": offer}
 FPS, DUR = 30, 7.0
 
 
@@ -52,15 +52,17 @@ def video(spec, tpl, out):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("spec")
+    ap.add_argument("specs", nargs="+")
     ap.add_argument("--video", action="store_true")
     a = ap.parse_args()
-    spec = json.loads(pathlib.Path(a.spec).read_text(encoding="utf-8"))
-    tpl = TEMPLATES[spec.get("template", "steps")]
-    year = spec["date"][:4]
-    still(spec, tpl, pathlib.Path(f"img/{year}/{spec['code']}.jpg"))
-    if a.video:
-        video(spec, tpl, pathlib.Path(f"video/{year}/{spec['code']}.mp4"))
+    for path in a.specs:
+        spec = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
+        tpl = TEMPLATES[spec.get("template", "steps")]
+        year = spec["date"][:4]
+        still(spec, tpl, pathlib.Path(f"img/{year}/{spec['code']}.jpg"))
+        if a.video:
+            video(spec, tpl, pathlib.Path(f"video/{year}/{spec['code']}.mp4"))
+        print(spec["code"], "ok")
 
 
 if __name__ == "__main__":

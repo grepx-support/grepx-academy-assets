@@ -9,8 +9,22 @@
   "subline": "Save your work. Go back in time. Share it.",
   "chip_mono": true,
   "steps": [
-    {"chip": "git add", "title": "Pick the changes", "detail": "you want to keep"},
-    {"chip": "git commit", "title": "Save a snapshot", "detail": "with a short note"},
-    {"chip": "git push", "title": "Send it to the shared", "detail": "copy your team uses"}
-  ]
+    {
+      "chip": "git add",
+      "title": "Pick the changes",
+      "detail": "you want to keep"
+    },
+    {
+      "chip": "git commit",
+      "title": "Save a snapshot",
+      "detail": "with a short note"
+    },
+    {
+      "chip": "git push",
+      "title": "Send it to the shared",
+      "detail": "copy your team uses"
+    }
+  ],
+  "topic_key": "git-three-commands",
+  "caption": "Three commands. Most of your Git day.\n\nGit is part of the GrepX Academy Toolkit, taught in live instructor-led cohorts.\n\nकोड सुरक्षित ठेवण्याची सवय आजपासूनच लावा.\n\nWhatsApp us: https://wa.me/918208884744?text=Hi%2C%20I%20saw%20post%20GXT-1214\n#GrepXAcademy #Git"
 }

@@ -1,0 +1,30 @@
+{
+  "code": "GXT-1215",
+  "date": "2026-12-15",
+  "school": "T",
+  "pillar": "Build breakdown",
+  "topic_key": "fullstack-three-layers",
+  "template": "steps",
+  "headline_1": "One app.",
+  "headline_2": "Three layers.",
+  "subline": "What you build in Full-Stack.",
+  "chip_mono": true,
+  "steps": [
+    {
+      "chip": "UI",
+      "title": "What users see",
+      "detail": "buttons, forms, pages"
+    },
+    {
+      "chip": "API",
+      "title": "The logic in between",
+      "detail": "rules, checks, data flow"
+    },
+    {
+      "chip": "DB",
+      "title": "Where data lives",
+      "detail": "saved, searched, kept safe"
+    }
+  ],
+  "caption": "Every app on your phone has these three layers.\n\nAt GrepX Academy you build all three on real projects, in live instructor-led cohorts.\n\nप्रत्येक अ‍ॅपचे तीन थर. तिन्ही स्वतः बनवायला शिका.\n\nWhatsApp us: https://wa.me/918208884744?text=Hi%2C%20I%20saw%20post%20GXT-1215\n#GrepXAcademy #FullStack"
+}

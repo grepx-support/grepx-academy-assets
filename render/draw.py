@@ -51,3 +51,17 @@ def faded(cr, alpha, dy, draw):
 def ease(x):
     x = max(0.0, min(1.0, x))
     return 1 - (1 - x) ** 3
+
+
+def wrap(cr, s, size, family, weight, maxw):
+    """Greedy word wrap; returns list of lines."""
+    line, out = "", []
+    for w in s.split():
+        cand = (line + " " + w).strip()
+        if line and width(cr, cand, size, family, weight) > maxw:
+            out.append(line)
+            line = w
+        else:
+            line = cand
+    out.append(line)
+    return out
