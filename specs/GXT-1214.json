@@ -1,0 +1,16 @@
+{
+  "code": "GXT-1214",
+  "date": "2026-12-14",
+  "school": "T",
+  "pillar": "Skill explainer",
+  "template": "steps",
+  "headline_1": "Git in",
+  "headline_2": "3 commands",
+  "subline": "Save your work. Go back in time. Share it.",
+  "chip_mono": true,
+  "steps": [
+    {"chip": "git add", "title": "Pick the changes", "detail": "you want to keep"},
+    {"chip": "git commit", "title": "Save a snapshot", "detail": "with a short note"},
+    {"chip": "git push", "title": "Send it to the shared", "detail": "copy your team uses"}
+  ]
+}
