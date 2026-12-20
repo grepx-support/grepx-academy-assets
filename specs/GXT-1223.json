@@ -1,0 +1,30 @@
+{
+  "code": "GXT-1223",
+  "date": "2026-12-23",
+  "school": "T",
+  "pillar": "Career clarity",
+  "topic_key": "portfolio-three-moves",
+  "template": "steps",
+  "headline_1": "Your portfolio,",
+  "headline_2": "in 3 moves.",
+  "subline": "Projects that show how you think.",
+  "chip_mono": false,
+  "steps": [
+    {
+      "chip": "One idea",
+      "title": "Solve a real problem",
+      "detail": "yours or a friend's"
+    },
+    {
+      "chip": "README",
+      "title": "Explain your choices",
+      "detail": "what, why and how"
+    },
+    {
+      "chip": "GitHub",
+      "title": "Make it public",
+      "detail": "code anyone can read"
+    }
+  ],
+  "caption": "A portfolio shows how you think, not just what you know.\n\nAt GrepX School of Technology you build real projects in live instructor-led cohorts.\n\nतुमचे प्रोजेक्ट्स तुमची ओळख सांगतात.\n\nWhatsApp us: https://wa.me/918208884744?text=Hi%2C%20I%20saw%20post%20GXT-1223\n#GrepXAcademy #Portfolio"
+}

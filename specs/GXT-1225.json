@@ -1,0 +1,31 @@
+{
+  "code": "GXT-1225",
+  "date": "2026-12-25",
+  "school": "T",
+  "pillar": "Course spotlight",
+  "topic_key": "tech-start-one-course",
+  "template": "offer",
+  "headline_1": "Start with",
+  "headline_2": "one course.",
+  "subline": "Full-Stack, AI, Python, Data, Cloud, DSA.",
+  "tiles": [
+    {
+      "big": "₹9,999",
+      "small": "per course, from"
+    },
+    {
+      "big": "14 to 60",
+      "small": "days per course"
+    },
+    {
+      "big": "Live",
+      "small": "instructor-led cohorts"
+    },
+    {
+      "big": "Toolkit",
+      "small": "Git, Docker, CI/CD, AI"
+    }
+  ],
+  "cta": "Ask about a course: WhatsApp +91 820 888 4744",
+  "caption": "14 courses across Full-Stack, AI, Python, Data, Cloud and DSA.\n\nLive instructor-led cohorts, 14 to 60 days per course, from ₹9,999. Real projects and the Academy Toolkit.\n\nएक कोर्स निवडा आणि सुरुवात करा.\n\nWhatsApp us: https://wa.me/918208884744?text=Hi%2C%20I%20saw%20post%20GXT-1225\n#GrepXAcademy #Nagpur"
+}

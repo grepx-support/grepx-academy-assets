@@ -1,0 +1,19 @@
+{
+  "code": "GXA-1224",
+  "date": "2026-12-24",
+  "school": "A",
+  "pillar": "Python and AI basics",
+  "topic_key": "python-string-repeat",
+  "template": "quiz",
+  "headline_1": "Python basics.",
+  "headline_2": "What prints?",
+  "subline": "",
+  "question": "print(\"Hi\" * 3) shows what?",
+  "options": [
+    "Hi 3",
+    "HiHiHi",
+    "Error"
+  ],
+  "answer": 1,
+  "caption": "आधी उत्तर ओळखा. Guess first.\n\nउत्तर: B, HiHiHi. Python मध्ये शब्द गुणिले संख्या म्हणजे तो शब्द तितक्या वेळा.\n\nAnswer: B, HiHiHi. In Python, text times a number repeats the text.\n\nLive Python and AI basics for Grades 3 to 9 at GrepX Academy.\n\nWhatsApp us: https://wa.me/918208884744?text=Hi%2C%20I%20saw%20post%20GXA-1224\n#GrepXAcademy #KidsCoding"
+}

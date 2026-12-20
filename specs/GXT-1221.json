@@ -1,0 +1,30 @@
+{
+  "code": "GXT-1221",
+  "date": "2026-12-21",
+  "school": "T",
+  "pillar": "Skill explainer",
+  "topic_key": "cicd-three-steps",
+  "template": "steps",
+  "headline_1": "CI/CD, in",
+  "headline_2": "3 steps.",
+  "subline": "Every push checked before it ships.",
+  "chip_mono": true,
+  "steps": [
+    {
+      "chip": "git push",
+      "title": "Send your change",
+      "detail": "to the shared repo"
+    },
+    {
+      "chip": "run tests",
+      "title": "Build and check",
+      "detail": "automatically, every time"
+    },
+    {
+      "chip": "deploy",
+      "title": "Ship if all pass",
+      "detail": "no manual copying"
+    }
+  ],
+  "caption": "CI/CD means every push is built and tested before it ships. Small changes, caught early.\n\nCI/CD is part of the GrepX Academy Toolkit, taught in live instructor-led cohorts.\n\nप्रत्येक बदल आधी तपासला जातो, मग पुढे जातो.\n\nWhatsApp us: https://wa.me/918208884744?text=Hi%2C%20I%20saw%20post%20GXT-1221\n#GrepXAcademy #DevOps"
+}

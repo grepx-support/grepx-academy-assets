@@ -1,0 +1,28 @@
+{
+  "code": "GXT-1222",
+  "date": "2026-12-22",
+  "school": "T",
+  "pillar": "Build breakdown",
+  "topic_key": "static-vs-fullstack",
+  "template": "split",
+  "headline_1": "Page or app?",
+  "headline_2": "Spot the gap.",
+  "subline": "What changes when you add a backend.",
+  "left_label": "Static page",
+  "right_label": "Full-stack app",
+  "rows": [
+    {
+      "old": "Same page for everyone",
+      "new": "Personal to each user"
+    },
+    {
+      "old": "Text fixed in the code",
+      "new": "Data saved in a database"
+    },
+    {
+      "old": "Read and leave",
+      "new": "Sign in, save, return"
+    }
+  ],
+  "caption": "A static page shows. A full-stack app remembers.\n\nAt GrepX Academy you build full-stack apps on real projects, in live instructor-led cohorts.\n\nपेज फक्त दाखवतं, अ‍ॅप लक्षात ठेवतं.\n\nWhatsApp us: https://wa.me/918208884744?text=Hi%2C%20I%20saw%20post%20GXT-1222\n#GrepXAcademy #WebDev"
+}
